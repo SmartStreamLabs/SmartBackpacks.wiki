@@ -46,9 +46,3 @@ Storage upgrades:
 - `Storage Upgrade V`: increases stack capacity per slot to `2,024`.
 - `Ultimate Storage Upgrade`: gives extremely high stack capacity per slot.
 
-If you want, I can also turn this into a cleaner categorized version, for example:
-- `Storage Upgrades`
-- `Automation Upgrades`
-- `Utility Upgrades`
-- `Machine Upgrades`
-- `Player Upgrades`

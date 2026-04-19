@@ -1,1 +1,1 @@
-![backpack](https://cdn.discordapp.com/attachments/1413612442000298040/1494630799801192468/Smartbackpacks_background.png?ex=69e34ee7&is=69e1fd67&hm=e59addd8ad2944cee2ca73513ea6fb5e7ef17c6ce26fcaf2077f821cd94084b1&animated=true)
+<img width="1380" height="743" alt="Smartbackpacks background" src="https://github.com/user-attachments/assets/e54601c8-af75-48d3-bc13-63bfa346d8e6" />

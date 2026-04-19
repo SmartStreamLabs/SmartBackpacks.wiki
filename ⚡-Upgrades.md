@@ -44,5 +44,5 @@ Storage upgrades:
 - `Storage Upgrade III`: increases stack capacity per slot to `356`.
 - `Storage Upgrade IV`: increases stack capacity per slot to `612`.
 - `Storage Upgrade V`: increases stack capacity per slot to `2,024`.
-- `Ultimate Storage Upgrade`: gives extremely high stack capacity per slot.
+- `Ultimate Storage Upgrade`: gives extremely high stack capacity per slot. | 2 billion!
 
